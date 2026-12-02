@@ -96,7 +96,6 @@ import bottom7 from "../assets/news/uzb/bottom/seven.webp"
 import ak from "../assets/news/uzb/bottom/ak.webp"
 
 // 2026 Astana
-
 import one26 from "../assets/news26/astana/one.webp"
 import two26 from "../assets/news26/astana/two.webp"
 import three26 from "../assets/news26/astana/three.webp"
@@ -110,7 +109,6 @@ import frankFour from "../assets/news26/frankfurt/four.webp"
 import frankFife from "../assets/news26/frankfurt/fife.webp"
 
 // 2026 Turkia
-
 import turk26Main from "../assets/turkish26/main.webp"
 import turk1 from "../assets/turkish26/t1.webp"
 import turk2 from "../assets/turkish26/t2.webp"
@@ -125,7 +123,6 @@ import turk9 from "../assets/turkish26/t9.webp"
 import turk6 from "../assets/turkish26/t6.webp"
 
 // 2026 AVGONISTON
-
 import avgan1 from "../assets/avgan26/front.webp"
 import avganOne from "../assets/avgan26/one.webp"
 import avganTwo from "../assets/avgan26/two.webp"
@@ -134,7 +131,6 @@ import avganFour from "../assets/avgan26/four.webp"
 import avganFife from "../assets/avgan26/fife.webp"
 
 // 2026 Full TRT
-
 import full1 from "../assets/fullTrt/one.webp"
 import full2 from "../assets/fullTrt/two.webp"
 import full3 from "../assets/fullTrt/three.webp"
@@ -142,7 +138,6 @@ import full4 from "../assets/fullTrt/four.webp"
 import full5 from "../assets/fullTrt/fife.webp"
 
 //11-september
-
 import one11 from "../assets/news26/trt11/one.webp"
 import two11 from "../assets/news26/trt11/two.webp"
 import three11 from "../assets/news26/trt11/three.webp"
@@ -150,7 +145,6 @@ import four11 from "../assets/news26/trt11/four.webp"
 import fife11 from "../assets/news26/trt11/fife.webp"
 
 // Tashkent 21-23 Oktober
-
 import tashOne from "../assets/news26/toshkent/one.webp"
 import tashTwo from "../assets/news26/toshkent/two.webp"
 import tashThree from "../assets/news26/toshkent/three.webp"
@@ -158,12 +152,18 @@ import tashFour from "../assets/news26/toshkent/four.webp"
 import tashFife from "../assets/news26/toshkent/fife.webp"
 
 // dubai 2026
-
 import dubaiOne from "../assets/news26/dubai/one.webp"
 import dubaiTwo from "../assets/news26/dubai/two.webp"
 import dubaiThree from "../assets/news26/dubai/three.webp"
 import dubaiFour from "../assets/news26/dubai/four.webp"
 import dubaiMain from "../assets/news26/dubai/main.webp"
+
+// uzb 2026
+import uzbOne from "../assets/uzb/one.webp"
+import uzbTwo from "../assets/uzb/two.webp"
+import uzbThree from "../assets/uzb/three.webp"
+import uzbFour from "../assets/uzb/four.webp"
+import uzbFife from "../assets/uzb/fife.webp"
 
 export const PARTNER = [
   {
@@ -642,6 +642,33 @@ export const Swipper = [
 
 export const newsData = [
   {
+    id: 10,
+    category: "Новости",
+    world: [""],
+    title: "TRT принимает участие в международном бизнес-форуме «Новый Узбекистан: перекрёсток мировых рынков»",
+    description: [""],
+    date: "30 ноября – 3 декабря 2026 г.",
+    img: uzbOne,
+    gallerySections: [
+      {
+        heading: "",
+        texts: [
+          "СП ООО TRT (Technologies of Real Time) приняло участие в международном бизнес-форуме «Новый Узбекистан: перекрёсток мировых рынков» в Ташкенте. В первый день форума собрались более 3000 участников из почти 80 стран, включая представителей экспортирующих компаний Узбекистана. На выставочных стендах, организованных Компанией по развитию торговли, посетители могли ознакомиться с продукцией, произведённой в Узбекистане, и узнать больше о компаниях-производителях.",
+          "Для TRT внимание форума к международной торговле тесно связано с нашей работой на рынке автомобильных запчастей для послепродажного обслуживания. Мы базируемся в Узбекистане и производим компоненты подвески, рулевого управления и тормозной системы, включая рычаги подвески, шаровые опоры, рулевые наконечники, рулевые тяги, стойки стабилизатора, сайлентблоки и тормозные диски. Эти детали закупают дистрибьюторы, поставляют дилеры запчастей и ежедневно устанавливают специалисты автосервисов.",
+        ],
+        images: [uzbOne, uzbTwo, uzbThree, uzbFour, uzbFife]
+      },
+      {
+        heading: "",
+        texts: [
+          "Для дистрибьютора, рассматривающего нового поставщика, один из первых вопросов — охватывает ли ассортимент автомобили, на которых ездят его клиенты. Подобные форумы дают производителям и покупателям возможность напрямую обсудить эти потребности. Для нашей команды понимание того, какие модели автомобилей наиболее распространены на конкретном рынке и какие запчасти наиболее востребованы, — это полезная отправная точка для долгосрочного партнёрства.",
+          "Мы приглашаем к сотрудничеству дистрибьюторов, дилеров запчастей и компании автомобильного рынка послепродажного обслуживания, заинтересованные в закупке комплектующих из Узбекистана. Чтобы запросить каталог продукции TRT, проверить наличие запчастей для конкретных моделей автомобилей или обсудить возможности дистрибуции на вашем рынке, свяжитесь с нашим отделом продаж по адресу sales@trt-parts.com.",
+        ],
+        images: []
+      }
+    ]
+  },
+  {
     id: 4,
     category: "Новости",
     world: ["Автомеханика Дубай", "Автомеханика Ташкент", "Автомеханика Франкфурт", "Автомеханика Астана"],
@@ -915,6 +942,33 @@ export const newsData = [
 ]
 
 export const newsDataEn = [
+  {
+    id: 10,
+    category: "News",
+    world: [""],
+    title: "TRT Participates in the “New Uzbekistan: Crossroads of Global Markets” International Business Forum",
+    description: [""],
+    date: "30 November – 3 December, 2026",
+    img: uzbOne,
+    gallerySections: [
+      {
+        heading: "",
+        texts: [
+          "TRT JV LLC (Technologies of Real Time) took part in the “New Uzbekistan: Crossroads of Global Markets” international business forum in Tashkent. The opening day brought together more than 3,000 participants from nearly 80 countries, including representatives of Uzbekistan’s exporting companies. At exhibition stands organized by the Trade Development Company, visitors could explore products manufactured in Uzbekistan and learn more about the companies behind them.",
+          "For TRT, the forum’s focus on international trade is closely connected to our work in the automotive aftermarket. Based in Uzbekistan, we manufacture suspension, steering, and brake components, including control arms, ball joints, tie rod ends, rack ends, stabilizer links, bushings, and brake discs. These are parts that distributors stock, spare-parts dealers supply, and service professionals install every day.",
+        ],
+        images: [uzbOne, uzbTwo, uzbThree, uzbFour, uzbFife]
+      },
+      {
+        heading: "",
+        texts: [
+          "For a distributor considering a new supplier, one of the first questions is whether the product range covers the vehicles its customers drive. Forums like this one give manufacturers and buyers a chance to discuss those needs directly. For our team, understanding which vehicle models are common in a particular market and which replacement parts are most in demand is a useful starting point for a long-term partnership.",
+          "We welcome enquiries from distributors, spare-parts dealers, and automotive aftermarket companies interested in sourcing components from Uzbekistan. To request the TRT product catalogue, check parts availability for specific vehicle models, or discuss distribution opportunities in your market, contact our sales team at sales@trt-parts.com.",
+        ],
+        images: []
+      }
+    ]
+  },
   {
     id: 4,
     category: "News",

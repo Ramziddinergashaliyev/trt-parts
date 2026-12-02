@@ -60,56 +60,6 @@ const NewsSingle = () => {
         }
     }, [news])
 
-    // Bet	    Bet	    Bet	    Garov tikmoq
-    // Cost	    Cost	Cost	Narxi bo'lmoq
-    // Cut	    Cut	    Cut	    Kesmoq
-    // Hit	    Hit	    Hit	    Urmoq
-    // Hurt	    Hurt	Hurt	Og'ritmoq
-    // Let	    Let	    Let	    Ruxsat bermoq
-
-    // Bend	    Bent	Bent	Egmoq
-    // Bleed	Bled	Bled	Qonamoq
-    // Bring	Brought	Brought	Olib kelmoq
-    // Build	Built	Built	Qurmoq
-    // Buy	    Bought	Bought	Sotib olmoq
-    // Catch	Caught	Caught	Tutmoq
-    // Dig	    Dug	    Dug	    Qazimoq
-    // Feed	    Fed	    Fed	    Ovqatlantirmoq
-    // Feel	    Felt	Felt	His qilmoq
-    // Fight	Fought	Fought	Urushmoq
-    // Find	    Found	Found	Topmoq
-    // Hang	    Hung	Hung	Ilmoq
-    // Have	    Had	    Had	    Ega bo'lmoq
-    // Hear	    Heard	Heard	Eshitmoq
-    // Hold	    Held	Held	Ushlab turmoq
-    // Keep	    Kept	Kept	Saqlamoq
-    // Lay	    Laid	Laid	Qo'ymoq
-    // Lead	    Led	    Led	    Yetaklamoq
-    // Leave	Left	Left	Ketmoq
-    // Lend	    Lent	Lent	Qarzga bermoq
-
-    // Begin	Began	Begun	Boshlamoq
-    // Bite	    Bit	    Bitten	Tishlamoq
-    // Blow	    Blew	Blown	Puflamoq
-    // Break	Broke	Broken	Sindirmoq
-    // Choose	Chose	Chosen	Tanlamoq
-    // Do	    Did	    Done	Qilmoq
-    // Draw	    Drew	Drawn	Chizmoq
-    // Drink	Drank	Drunk	Ichmoq
-    // Drive	Drove	Driven	Haydamoq
-    // Eat	    Ate	    Eaten	Yemoq
-    // Fall	    Fell	Fallen	Yiqilmoq
-    // Fly	    Flew	Flown	Uchmoq
-    // Forget	Forgot	Forgotten	Unutmoq
-    // Forgive	Forgave	Forgiven	Kechirmoq
-    // Freeze	Froze	Frozen	Muzlamoq
-    // Get	    Got	    Gotten	Olmoq
-    // Give	    Gave	Given	Bermoq
-    // Go	    Went	Gone	Bormoq
-    // Hide	    Hid	    Hidden	Yashirmoq
-    // Know	    Knew	Known	Bilmoq
-    // Lie	    Lay	    Lain	Yotmoq
-
     useEffect(() => {
         if (!lightbox) return
 
@@ -362,7 +312,7 @@ const NewsSingle = () => {
         )
     }
 
-    if ([6, 7, 8, 9].includes(currentId)) {
+    if ([6, 7, 8, 9, 10].includes(currentId)) {
         return (
             <div className="news-single-page">
                 <div className="news-single-container container">
