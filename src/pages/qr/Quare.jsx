@@ -1,6 +1,6 @@
 import React from "react";
 import "./quare.scss";
-import img from "../../assets/img/query.png";
+import img from "../../assets/img/query.webp";
 
 const Quare = () => {
     return (
