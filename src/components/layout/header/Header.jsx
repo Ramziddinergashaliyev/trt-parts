@@ -72,6 +72,7 @@ const Header = () => {
     { to: "/razdel", label: t("Каталог") },
     { to: "/accardion", label: t("Партнеры") },
     { to: "/contact", label: t("Контакты") },
+    // { to: "/education", label: t("Education") },
   ];
 
   const showResults = searchOpen && trimmedValue.length > 0;

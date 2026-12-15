@@ -165,6 +165,12 @@ import uzbThree from "../assets/uzb/three.webp"
 import uzbFour from "../assets/uzb/four.webp"
 import uzbFife from "../assets/uzb/fife.webp"
 
+//Education
+import eduOne from "../assets/education/one.webp"
+import eduTwo from "../assets/education/two.webp"
+import eduThree from "../assets/education/three.webp"
+import eduFour from "../assets/education/four.webp"
+
 export const PARTNER = [
   {
     id: 1,
@@ -1243,3 +1249,330 @@ export const newsDataEn = [
     ]
   },
 ]
+
+const products = [
+  ['EUROTEC GX7000', '0W-20', 'API SN/CF', '/singleProduct/58'],
+  ['EUROTEC GTX7000', '0W-20', 'API SN/GF-5', '/singleProduct/69'],
+  ['EUROTEC GTX7000', '0W-30', 'API SN', '/singleProduct/88'],
+  ['SP-TEC GP7000', '0W-30', 'API SP', '/singleProduct/89'],
+  ['EUROTEC GX7000', '0W-30', 'API SN/CF', '/singleProduct/87'],
+  ['EUROTEC GTX7000', '0W-40', 'API SN', '/singleProduct/90'],
+  ['SP-TEC GP7000', '0W-40', 'API SP', '/singleProduct/91'],
+  ['EUROTEC GX7000', '5W-30', 'API SN/CF', '/singleProduct/59'],
+  ['SP-TEC GP7000', '5W-30', 'API SP', '/singleProduct/150'],
+  ['EUROTEC GX7000', '5W-40', 'API SN/CF', '/singleProduct/60'],
+  ['SP-TEC GP5000', '10W-30', 'API SP', '/singleProduct/149'],
+  ['X-TREME GJ5000', '10W-40', 'API SJ/CF', '/singleProduct/115'],
+  ['EUROTEC GX5000', '10W-40', 'API SN/CF', '/singleProduct/72'],
+  ['DRIVE GL5000', '10W-40', 'API SL/CF', '/singleProduct/61'],
+  ['EVOLUTION G3000', '15W-40', 'API SG/CD', '/singleProduct/64'],
+  ['DRIVE GL3000', '15W-40', 'API SL/CF', '/singleProduct/74'],
+  ['X-TREME GJ3000', '15W-50', 'API SJ/CF', '/singleProduct/75'],
+  ['DRIVE GL3000', '20W-50', 'API SL/CF', '/singleProduct/73'],
+  ['MAXIMA GP3000', '20W-50', 'API SP', '/singleProduct/148'],
+  ['MAXIMA G3000', '20W-50', 'API SG/CD', '/singleProduct/68'],
+]
+
+const rows = products.map(([name, grade, spec, to]) => [
+  { text: name, to },
+  grade,
+  spec,
+])
+
+const CATALOGUE_PDF = ''
+
+export const educationDataEN = {
+  heroTitle: 'Valesco Education & Knowledge Hub',
+  hero: eduOne,
+  heading: 'Everything a car owner should know',
+  intro: 'Click through these categories for clear, trustworthy and practical information about Valesco.',
+  categories: [
+    {
+      id: 'know-your-oil',
+      crumb: 'Know Your Oil',
+      title: "Motor Oil FAQ's & Viscosity Guide",
+      text: "FAQ's, viscosities & engine oil guide",
+      image: eduTwo,
+      hero: eduThree,
+      heroTitle: 'Know Your Oil with Our Engine Oil Guide',
+      intro: 'Read our engine oil guide and get facts on motor oil. Our information will help you get to know your car better and keep it performing at its best.',
+      articles: [
+        {
+          id: '0w-motor-oil-and-viscosity-faqs',
+          title: 'Valesco Motor Oil and Viscosity Guide',
+          text: 'Understanding oil grades and choosing the right oil for your engine',
+          image: eduFour,
+          content: [
+            'Choosing motor oil starts with the requirements for your exact engine. Match the SAE viscosity, performance specification and any required vehicle manufacturer approval before selecting a product. This Valesco guide explains the grades in our passenger-car and light-commercial range, answers common maintenance questions and brings together all 20 products currently listed in this section of our catalogue.',
+          ],
+          sections: [
+            {
+              title: 'Understanding motor oil',
+              faqs: [
+                {
+                  question: 'What does engine oil do?',
+                  answer: 'Engine oil forms a lubricating film between moving components to help limit friction and wear. It also carries heat away from lubricated areas and helps manage deposits and contaminants. These functions depend on using a suitable formulation, maintaining the correct oil level and replacing the oil and filter at the recommended intervals.',
+                },
+                {
+                  question: 'What does viscosity mean?',
+                  answer: 'Viscosity describes a fluid’s resistance to flow. Engine oil becomes thicker as it cools and thinner as it heats up. The correct viscosity helps the lubrication system deliver oil during starting and maintain the oil film the engine needs in operation. A thicker oil is not automatically a better choice.',
+                },
+                {
+                  question: 'What do the numbers in 0W-20 and 5W-30 mean?',
+                  answer: 'These are SAE viscosity grades. The number before W describes the oil’s low-temperature cranking and pumping classification; W stands for winter. A lower W grade meets requirements at lower test temperatures. The number after W identifies its viscosity grade at high temperature. For example, 0W-20 and 5W-30 have different cold-temperature classifications and different high-temperature grades. Neither number is a direct outside-temperature limit, and zero does not mean zero protection.',
+                },
+                {
+                  question: 'How is a multigrade oil different from a monograde oil?',
+                  answer: 'A multigrade oil, such as 5W-30, meets both a winter classification and a high-temperature viscosity grade. A monograde oil, such as SAE 30, is identified by a single grade. Multigrade oils are widely used in passenger vehicles because they cover starting and operating conditions within one formulation. Always use the type specified for your engine.',
+                },
+              ],
+            },
+            {
+              title: 'Understanding 0W oils',
+              faqs: [
+                {
+                  question: 'Is 0W-20 only for winter?',
+                  answer: 'No. The 0W rating describes low-temperature performance, while the 20 rating describes the high-temperature viscosity grade. An engine designed for 0W-20 may use it throughout the year when the manufacturer specifies it. Summer heat alone is not a reason to move to a heavier grade.',
+                },
+                {
+                  question: 'Is 0W-20 too thin to protect an engine?',
+                  answer: 'Protection depends on matching the oil to the engine. A 0W-20 oil that meets the required performance specifications can provide the intended lubrication in an engine designed for that grade. It is not a universal choice for engines that require a different viscosity.',
+                },
+                {
+                  question: 'Can I replace 5W-30 with 0W-20?',
+                  answer: 'Use 0W-20 in place of 5W-30 only if your vehicle manufacturer explicitly permits it for your engine and operating conditions. The change affects the high-temperature viscosity grade as well as the winter rating. Selecting a lower W number does not, by itself, establish compatibility.',
+                },
+                {
+                  question: 'Can I use 0W-20 instead of 5W-20?',
+                  answer: 'Although both have a high-temperature grade of 20, they have different low-temperature classifications. Some manufacturers allow this substitution; others specify a particular grade or approval. Check the manual’s permitted alternatives and the complete product specification.',
+                },
+                {
+                  question: 'Should an older engine use thicker oil?',
+                  answer: 'Age or mileage alone does not determine the correct viscosity. Start with the manufacturer’s recommendation and consider any documented guidance for the engine’s condition. If oil consumption increases or a leak appears, have the cause checked. Changing to a heavier oil without an approved recommendation can leave the underlying problem unresolved. When comparing oils, read the full specification as well as the viscosity. Two products with the same SAE grade can have different performance characteristics and vehicle applications.',
+                },
+              ],
+            },
+            {
+              title: 'Comparing the viscosity grades in our range',
+              faqs: [
+                {
+                  question: 'How do 0W-20, 0W-30 and 0W-40 differ?',
+                  answer: 'All three meet the 0W low-temperature classification, but their high-temperature viscosity grades differ. Valesco lists products in each of these grades. Choose the grade specified for your engine; a shared 0W rating does not make them interchangeable.',
+                },
+                {
+                  question: 'What is the difference between 5W-30 and 5W-40?',
+                  answer: 'Both meet the 5W winter classification. The 40 grade has a higher high-temperature viscosity range than the 30 grade. Your engine may require one grade or permit alternatives under stated conditions. Compare the complete specification as well as the SAE numbers, rather than selecting a heavier grade solely because the weather is hot.',
+                },
+                {
+                  question: 'How should I choose between 10W-30 and 10W-40?',
+                  answer: 'Start with the grades your vehicle manufacturer permits. Both have a 10W winter classification, while the second number identifies a different high-temperature grade. The Valesco range includes SP-TEC GP5000 10W-30 API SP and several 10W-40 products with different performance designations. The product name and full specification both matter.',
+                },
+                {
+                  question: 'When are 15W-40, 15W-50 and 20W-50 appropriate?',
+                  answer: 'These grades are options for engines whose manufacturers specify or permit them. They have higher winter classifications than 0W or 5W oils, and their cold-start requirements differ. Vehicle age, high mileage or warm weather alone does not establish suitability. Check the permitted viscosity and performance category before choosing one.',
+                },
+                {
+                  question: 'Are products with the same viscosity equivalent?',
+                  answer: 'A matching SAE grade does not establish equivalent performance. For example, Valesco lists MAXIMA GP3000 20W-50 API SP, MAXIMA G3000 20W-50 API SG/CD and DRIVE GL3000 20W-50 API SL/CF. These entries share a viscosity grade but list different service categories. Confirm the exact product designation required for the application.',
+                },
+              ],
+            },
+            {
+              title: 'Choosing and maintaining your oil',
+              faqs: [
+                {
+                  question: 'What is the difference between viscosity and API performance?',
+                  answer: 'SAE viscosity describes how oil behaves in viscosity tests. An API service category, such as SP or SN, identifies a set of engine-oil performance requirements. These are different parts of the selection process. Match the required viscosity, performance category and any additional manufacturer specification. An API category printed in a product description should not be treated as proof of a vehicle manufacturer’s formal approval. Where an approval is required, verify it in current product documentation. ILSAC standards, such as GF-5, describe another set of passenger-car gasoline-engine oil requirements. Keep API categories and ILSAC standards distinct when reading a label. An older designation is not a substitute for a newer requirement; use the manufacturer’s specified performance level or an explicitly suitable alternative.',
+                },
+                {
+                  question: 'Are all synthetic oils interchangeable?',
+                  answer: 'No. Fully synthetic describes the formulation type; it does not establish that the oil meets every engine requirement. Different synthetic oils can have different viscosities, additive systems and specifications. Select the oil by the requirements for your exact engine, including any requirements associated with its exhaust aftertreatment system.',
+                },
+                {
+                  question: 'Can I mix oils or use a different grade for topping up?',
+                  answer: 'For routine topping up, use the same product where possible, or an oil that meets the vehicle’s specified viscosity and performance requirements. Mixing grades does not create a predictable, certified intermediate grade. If the specified oil is unavailable, follow the manufacturer’s emergency topping-up instructions rather than choosing an alternative by guesswork. Check the level using the procedure in your manual, add small amounts and recheck. Keep the level within the indicated range; overfilling can also cause problems.',
+                },
+                {
+                  question: 'Does low mileage mean I can delay an oil change?',
+                  answer: 'Low mileage does not automatically remove the need for an oil change. Follow the manufacturer’s time and distance limits or oil-life monitoring instructions. Short journeys and other demanding operating conditions may require a different maintenance schedule. Choosing synthetic oil alone does not authorise a longer interval.',
+                },
+                {
+                  question: 'What should I do if an oil warning light comes on?',
+                  answer: 'If the oil-pressure warning remains on with the engine running, stop safely and switch off the engine. Follow the vehicle handbook’s instructions before restarting. Low pressure can have several causes, and adding oil will not resolve every fault. Distinguish an oil-pressure warning from a routine service reminder or oil-level message; each requires a different response. Keep a record of the product used, the date, mileage and filter replacement. This makes the next service easier to plan and helps a workshop assess changes in oil consumption or engine behaviour.',
+                },
+              ],
+            },
+            {
+              title: 'Choosing a Valesco motor oil',
+              table: {
+                intro: 'Our passenger-car and light-commercial motor oil section currently lists 20 products across 10 SAE viscosity grades. The table below includes every product in that section, with its published product name, viscosity and headline performance designation. Click a product name to open its page. Packaging sizes are not counted as separate products. Dedicated diesel oils and other lubricant categories fall outside this table.',
+                linkLabel: 'View the Valesco catalogue',
+                linkTo: CATALOGUE_PDF,
+                columns: ['Valesco product line', 'SAE grade', 'Headline designation listed'],
+                rows,
+                note: 'Use this table to compare catalogue entries, then check the current label and technical data sheet against your handbook. Products sharing a viscosity may have different performance specifications. An API category or an ILSAC standard alone does not establish a vehicle manufacturer’s formal approval. Some entries retain older performance designations. API identifies SG and the diesel categories CF and CD as obsolete. Those listings should not be read as a recommendation for a modern engine. Check API category guidance alongside the vehicle’s current requirements, especially where an exhaust particulate filter is fitted.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
+
+export const educationData = {
+  heroTitle: 'Познавательный центр и база знаний Valesco',
+  hero: eduOne,
+  heading: 'Всё, что должен знать владелец автомобиля',
+  intro: 'Выберите категорию, чтобы получить понятную, надёжную и практичную информацию о Valesco.',
+  categories: [
+    {
+      id: 'know-your-oil',
+      crumb: 'Узнайте всё о масле',
+      title: 'Моторные масла: FAQ и руководство по вязкости',
+      text: 'FAQ, вязкость и руководство по моторным маслам',
+      image: eduTwo,
+      hero: eduThree,
+      heroTitle: 'Узнайте всё о масле с нашим руководством по моторным маслам',
+      intro: 'Прочитайте наше руководство по моторным маслам и узнайте важные факты. Эта информация поможет вам лучше понять свой автомобиль и поддерживать его в наилучшем состоянии.',
+      articles: [
+        {
+          id: '0w-motor-oil-and-viscosity-faqs',
+          title: 'Руководство Valesco по моторным маслам и вязкости',
+          text: 'Как понимать классы масел и выбрать подходящее масло для вашего двигателя',
+          image: eduFour,
+          content: [
+            'Выбор моторного масла начинается с требований к вашему конкретному двигателю. Прежде чем выбрать продукт, сопоставьте вязкость по SAE, спецификацию качества и необходимые допуски производителя автомобиля. В этом руководстве Valesco объясняются классы масел из нашей линейки для легковых и лёгких коммерческих автомобилей, даются ответы на частые вопросы по обслуживанию и собраны все 20 продуктов, которые сейчас указаны в этом разделе нашего каталога.',
+          ],
+          sections: [
+            {
+              title: 'Что нужно знать о моторном масле',
+              faqs: [
+                {
+                  question: 'Для чего нужно моторное масло?',
+                  answer: 'Моторное масло создаёт смазывающую плёнку между движущимися деталями, помогая ограничить трение и износ. Оно также отводит тепло от смазываемых узлов и помогает контролировать отложения и загрязнения. Эти функции зависят от того, подходит ли состав, поддерживается ли правильный уровень масла и заменяются ли масло и фильтр через рекомендуемые интервалы.',
+                },
+                {
+                  question: 'Что такое вязкость?',
+                  answer: 'Вязкость — это сопротивление жидкости течению. Моторное масло густеет при охлаждении и становится жиже при нагреве. Правильная вязкость помогает системе смазки подать масло при запуске и поддерживать масляную плёнку, необходимую двигателю во время работы. Более густое масло не обязательно лучше.',
+                },
+                {
+                  question: 'Что означают цифры в 0W-20 и 5W-30?',
+                  answer: 'Это классы вязкости по SAE. Число перед W описывает классификацию масла по проворачиванию и прокачиваемости при низкой температуре; W означает winter (зима). Чем ниже число перед W, тем при более низкой температуре испытаний масло соответствует требованиям. Число после W обозначает класс вязкости при высокой температуре. Например, 0W-20 и 5W-30 имеют разные низкотемпературные классы и разные высокотемпературные классы. Ни одно из чисел не является прямым пределом температуры воздуха, а ноль не означает отсутствие защиты.',
+                },
+                {
+                  question: 'Чем всесезонное масло отличается от летнего или зимнего (монограде)?',
+                  answer: 'Всесезонное масло, например 5W-30, соответствует и зимнему классу, и классу вязкости при высокой температуре. Монограде-масло, например SAE 30, обозначается одним классом. Всесезонные масла широко применяются в легковых автомобилях, поскольку один состав охватывает условия запуска и работы. Всегда используйте тип, указанный для вашего двигателя.',
+                },
+              ],
+            },
+            {
+              title: 'Что нужно знать о маслах 0W',
+              faqs: [
+                {
+                  question: '0W-20 подходит только для зимы?',
+                  answer: 'Нет. Обозначение 0W описывает низкотемпературные свойства, а 20 — класс вязкости при высокой температуре. Двигатель, рассчитанный на 0W-20, может использовать его круглый год, если это указано производителем. Летняя жара сама по себе не повод переходить на более вязкий класс.',
+                },
+                {
+                  question: '0W-20 слишком жидкое, чтобы защищать двигатель?',
+                  answer: 'Защита зависит от того, насколько масло соответствует двигателю. Масло 0W-20, отвечающее требуемым спецификациям, обеспечивает предусмотренную смазку в двигателе, рассчитанном на этот класс. Это не универсальный выбор для двигателей, которым требуется другая вязкость.',
+                },
+                {
+                  question: 'Можно ли заменить 5W-30 на 0W-20?',
+                  answer: 'Используйте 0W-20 вместо 5W-30 только если производитель автомобиля прямо разрешает это для вашего двигателя и условий эксплуатации. Замена затрагивает не только зимний класс, но и класс вязкости при высокой температуре. Более низкое число перед W само по себе не гарантирует совместимость.',
+                },
+                {
+                  question: 'Можно ли использовать 0W-20 вместо 5W-20?',
+                  answer: 'Хотя у обоих высокотемпературный класс 20, их низкотемпературные классы различаются. Одни производители допускают такую замену, другие указывают конкретный класс или допуск. Проверьте допустимые альтернативы в руководстве по эксплуатации и полную спецификацию продукта.',
+                },
+                {
+                  question: 'Нужно ли использовать более густое масло в старом двигателе?',
+                  answer: 'Возраст или пробег сами по себе не определяют правильную вязкость. Начните с рекомендации производителя и учитывайте документированные рекомендации по состоянию двигателя. Если расход масла увеличился или появилась течь, выясните причину. Переход на более вязкое масло без одобренной рекомендации может оставить основную проблему нерешённой. Сравнивая масла, читайте не только вязкость, но и полную спецификацию. Два продукта с одинаковым классом SAE могут иметь разные эксплуатационные характеристики и области применения.',
+                },
+              ],
+            },
+            {
+              title: 'Сравнение классов вязкости в нашей линейке',
+              faqs: [
+                {
+                  question: 'Чем отличаются 0W-20, 0W-30 и 0W-40?',
+                  answer: 'Все три соответствуют низкотемпературному классу 0W, но их высокотемпературные классы вязкости различаются. Valesco предлагает продукты в каждом из этих классов. Выбирайте класс, указанный для вашего двигателя; одинаковое обозначение 0W не делает их взаимозаменяемыми.',
+                },
+                {
+                  question: 'В чём разница между 5W-30 и 5W-40?',
+                  answer: 'Оба соответствуют зимнему классу 5W. Класс 40 имеет более высокий диапазон вязкости при высокой температуре, чем класс 30. Вашему двигателю может требоваться один класс, либо при определённых условиях допускаются альтернативы. Сравнивайте полную спецификацию, а не только числа SAE, и не выбирайте более вязкий класс лишь потому, что на улице жарко.',
+                },
+                {
+                  question: 'Как выбрать между 10W-30 и 10W-40?',
+                  answer: 'Начните с классов, которые допускает производитель вашего автомобиля. У обоих зимний класс 10W, а второе число обозначает разный высокотемпературный класс. В линейке Valesco есть SP-TEC GP5000 10W-30 API SP и несколько продуктов 10W-40 с разными обозначениями качества. Важны и название продукта, и его полная спецификация.',
+                },
+                {
+                  question: 'Когда подходят 15W-40, 15W-50 и 20W-50?',
+                  answer: 'Эти классы подходят для двигателей, производитель которых их указывает или допускает. Их зимние классы выше, чем у масел 0W или 5W, и требования к холодному пуску различаются. Возраст автомобиля, большой пробег или тёплая погода сами по себе не доказывают пригодность. Перед выбором проверьте допустимую вязкость и категорию качества.',
+                },
+                {
+                  question: 'Равноценны ли продукты с одинаковой вязкостью?',
+                  answer: 'Совпадение класса SAE не означает равенства эксплуатационных свойств. Например, Valesco предлагает MAXIMA GP3000 20W-50 API SP, MAXIMA G3000 20W-50 API SG/CD и DRIVE GL3000 20W-50 API SL/CF. У них одинаковый класс вязкости, но указаны разные категории качества. Убедитесь, что точное обозначение продукта соответствует требованиям вашего применения.',
+                },
+              ],
+            },
+            {
+              title: 'Выбор и обслуживание масла',
+              faqs: [
+                {
+                  question: 'В чём разница между вязкостью и качеством по API?',
+                  answer: 'Вязкость SAE описывает поведение масла в испытаниях на вязкость. Категория API, например SP или SN, определяет набор требований к эксплуатационным свойствам моторного масла. Это разные части процесса выбора. Подбирайте требуемую вязкость, категорию качества и любые дополнительные спецификации производителя. Категорию API, указанную в описании продукта, не следует считать доказательством официального допуска производителя автомобиля. Если допуск необходим, проверьте его в актуальной документации на продукт. Стандарты ILSAC, например GF-5, описывают другой набор требований к маслам для бензиновых двигателей легковых автомобилей. При чтении этикетки не смешивайте категории API и стандарты ILSAC. Более старое обозначение не заменяет более новое требование; используйте уровень качества, указанный производителем, или явно подходящую альтернативу.',
+                },
+                {
+                  question: 'Все ли синтетические масла взаимозаменяемы?',
+                  answer: 'Нет. «Полностью синтетическое» описывает тип состава, но не означает, что масло отвечает всем требованиям двигателя. Разные синтетические масла могут иметь разную вязкость, пакеты присадок и спецификации. Выбирайте масло по требованиям вашего конкретного двигателя, включая требования, связанные с системой дополнительной очистки выхлопных газов.',
+                },
+                {
+                  question: 'Можно ли смешивать масла или доливать другой класс?',
+                  answer: 'Для обычной доливки по возможности используйте тот же продукт или масло, соответствующее указанной для автомобиля вязкости и требованиям качества. Смешивание классов не создаёт предсказуемого сертифицированного промежуточного класса. Если указанного масла нет, следуйте инструкциям производителя по экстренной доливке, а не подбирайте замену наугад. Проверяйте уровень по процедуре из руководства, доливайте небольшими порциями и проверяйте снова. Держите уровень в пределах указанного диапазона; переполнение тоже может вызвать проблемы.',
+                },
+                {
+                  question: 'Означает ли малый пробег, что замену масла можно отложить?',
+                  answer: 'Малый пробег автоматически не отменяет необходимость замены масла. Соблюдайте ограничения производителя по времени и пробегу или инструкции системы контроля ресурса масла. Короткие поездки и другие тяжёлые условия эксплуатации могут потребовать иного графика обслуживания. Один лишь выбор синтетического масла не разрешает увеличивать интервал.',
+                },
+                {
+                  question: 'Что делать, если загорелась лампа давления масла?',
+                  answer: 'Если сигнал давления масла не гаснет при работающем двигателе, безопасно остановитесь и заглушите двигатель. Перед повторным запуском следуйте инструкциям руководства по эксплуатации. Низкое давление может иметь несколько причин, и доливка масла не устранит любую неисправность. Отличайте сигнал давления масла от обычного напоминания о ТО или сообщения об уровне масла; каждое требует своей реакции. Записывайте, какой продукт использован, дату, пробег и замену фильтра. Так проще планировать следующее обслуживание, а мастерской — оценивать изменения расхода масла или поведения двигателя.',
+                },
+              ],
+            },
+            {
+              title: 'Выбор моторного масла Valesco',
+              table: {
+                intro: 'В нашем разделе моторных масел для легковых и лёгких коммерческих автомобилей сейчас указано 20 продуктов в 10 классах вязкости SAE. В таблице ниже приведён каждый продукт этого раздела с опубликованным названием, вязкостью и основным обозначением качества. Нажмите на название продукта, чтобы открыть его страницу. Размеры упаковки не считаются отдельными продуктами. Специальные дизельные масла и другие категории смазочных материалов в эту таблицу не входят.',
+                linkLabel: 'Открыть каталог Valesco',
+                linkTo: CATALOGUE_PDF,
+                columns: ['Линейка продуктов Valesco', 'Класс SAE', 'Основное обозначение качества'],
+                rows,
+                note: 'Используйте эту таблицу для сравнения позиций каталога, а затем сверьте актуальную этикетку и технический паспорт с руководством по эксплуатации. Продукты с одинаковой вязкостью могут иметь разные спецификации качества. Одна лишь категория API или стандарт ILSAC не подтверждает официальный допуск производителя автомобиля. Некоторые позиции сохраняют устаревшие обозначения качества. API относит SG и дизельные категории CF и CD к устаревшим. Эти позиции не следует рассматривать как рекомендацию для современного двигателя. Сверяйтесь с рекомендациями API и с актуальными требованиями автомобиля, особенно при наличии сажевого фильтра.',
+              },
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}
+
+export const getCategory = (categoryId) =>
+  educationData.categories.find((c) => c.id === categoryId)
+
+export const getArticle = (categoryId, articleId) => {
+  const category = getCategory(categoryId)
+  const article = category?.articles.find((a) => a.id === articleId)
+  return category && article ? { category, article } : null
+}
+
+export const getCategoryEN = (categoryId) =>
+  educationDataEN.categories.find((c) => c.id === categoryId)
+
+export const getArticleEN = (categoryId, articleId) => {
+  const category = getCategoryEN(categoryId)
+  const article = category?.articles.find((a) => a.id === articleId)
+  return category && article ? { category, article } : null
+}

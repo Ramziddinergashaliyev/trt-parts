@@ -1,0 +1,368 @@
+$bg: #ffffff;
+$primary: #d6001c;
+$primary-dark: #a80016;
+$primary-soft: #fff1f2;
+$text: #1c1c1c;
+$muted: #6b6b6b;
+$border: #ededed;
+
+$bp-tablet: 992px;
+$bp-mobile: 640px;
+$ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+@mixin tablet {
+    @media (max-width: $bp-tablet) {
+        @content;
+    }
+}
+
+@mixin mobile {
+    @media (max-width: $bp-mobile) {
+        @content;
+    }
+}
+
+@keyframes heroIn {
+    from {
+        opacity: 0;
+        transform: scale(1.04);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes lineGrow {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+@mixin edu-shell {
+    .edu-shell {
+        background: $bg;
+        color: $text;
+        min-height: 100vh;
+        padding: 0px 0 90px;
+        font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    .edu-container {
+        max-width: 1350px;
+        margin: 0 auto;
+        width: 100%;
+        padding: 0px 12px;
+
+        @include mobile {
+            max-width: 1260px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .edu-shell *,
+        .edu-shell *::before,
+        .edu-shell *::after {
+            animation: none !important;
+            transition: none !important;
+        }
+    }
+}
+
+@mixin edu-breadcrumb {
+    .edu-breadcrumb {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 10px;
+        margin-bottom: 18px;
+        margin-top: 120px;
+        font-size: 18px;
+        color: $muted;
+        animation: fadeUp 0.5s $ease both;
+
+        a {
+            color: $muted;
+            text-decoration: none;
+            transition: color 0.2s;
+
+            &:hover {
+                color: $primary;
+            }
+        }
+
+        [aria-current='page'] {
+            color: $text;
+            font-weight: 600;
+        }
+
+        &__sep {
+            color: $primary;
+            font-size: 18px;
+            line-height: 1;
+        }
+    }
+}
+
+@mixin edu-hero {
+    .edu-hero {
+        position: relative;
+        height: 400px;
+        overflow: hidden;
+        background: $primary-soft;
+        border: 1px solid #aaa4;
+
+        @media (max-width: 1520px) {
+            height: 300px;
+        }
+
+        @include tablet {
+            height: 300px;
+        }
+
+        @include mobile {
+            height: 230px;
+            border-radius: 18px;
+        }
+
+        &__img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            animation: heroIn 1s $ease both;
+        }
+
+        &__title {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            max-width: 70%;
+            padding: 26px 40px 0 34px;
+            background: $bg;
+            border-top-right-radius: 28px;
+            animation: fadeUp 0.7s 0.25s $ease both;
+
+            h1 {
+                position: relative;
+                margin: 0;
+                padding-bottom: 14px;
+                font-size: clamp(24px, 3vw, 42px);
+                font-weight: 800;
+                line-height: 1.15;
+                letter-spacing: -0.01em;
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    left: 0;
+                    bottom: 0;
+                    width: 72px;
+                    height: 4px;
+                    border-radius: 4px;
+                    background: $primary;
+                    transform-origin: left;
+                    animation: lineGrow 0.6s 0.8s ease-out both;
+                }
+            }
+
+            @include mobile {
+                max-width: 94%;
+                padding: 18px 20px 0 16px;
+                border-top-right-radius: 18px;
+            }
+        }
+    }
+}
+
+@mixin edu-grid {
+    .edu-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+
+        @include tablet {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include mobile {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+    }
+}
+
+@mixin edu-card {
+    .edu-card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        border-radius: 22px;
+        overflow: hidden;
+        background: $bg;
+        color: $text;
+        text-decoration: none;
+        border: 1px solid $border;
+        box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+        animation: fadeUp 0.7s $ease both;
+        animation-delay: calc(0.55s + var(--i, 0) * 0.12s);
+        transition: transform 0.35s $ease, box-shadow 0.35s ease,
+            border-color 0.35s ease;
+
+        &::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 4px;
+            background: $primary;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.45s $ease;
+        }
+
+        &:hover,
+        &:focus-visible {
+            transform: translateY(-8px);
+            border-color: rgba($primary, 0.25);
+            box-shadow: 0 22px 44px rgba($primary, 0.16);
+
+            &::after {
+                transform: scaleX(1);
+            }
+
+            .edu-card__media img {
+                transform: scale(1.07);
+            }
+
+            .edu-card__media::after {
+                opacity: 1;
+            }
+
+            .edu-card__title {
+                color: $primary;
+            }
+
+            .edu-card__arrow {
+                background: $primary;
+                color: #fff;
+                transform: translateX(4px);
+            }
+        }
+
+        &:focus-visible {
+            outline: 3px solid $primary;
+            outline-offset: 3px;
+        }
+
+        &__media {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+            background: $primary-soft;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+                transition: transform 0.6s $ease;
+            }
+
+            &::after {
+                content: '';
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(to top,
+                        rgba($primary, 0.28),
+                        rgba($primary, 0) 60%);
+                opacity: 0;
+                transition: opacity 0.4s ease;
+            }
+
+            @include mobile {
+                height: 190px;
+            }
+        }
+
+        &__body {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            padding: 24px 24px 22px;
+        }
+
+        &__title {
+            margin: 0 0 10px;
+            font-size: 21px;
+            font-weight: 800;
+            line-height: 1.25;
+            transition: color 0.3s ease;
+        }
+
+        &__text {
+            margin: 0 0 24px;
+            font-size: 15px;
+            line-height: 1.55;
+            color: $muted;
+        }
+
+        &__link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: auto;
+            padding-top: 16px;
+            border-top: 1px solid $border;
+        }
+
+        &__link-label {
+            font-size: 15px;
+            font-weight: 700;
+            color: $primary;
+        }
+
+        &__arrow {
+            display: grid;
+            place-items: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: $primary-soft;
+            color: $primary;
+            transition: background 0.3s ease, color 0.3s ease,
+                transform 0.35s $ease;
+        }
+    }
+}

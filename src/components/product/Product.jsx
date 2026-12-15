@@ -23,7 +23,6 @@ const Product = ({ product, isTrue }) => {
     } catch (error) {
       toast.error("Произошла ошибка. Повторите попытку позже.");
     }
-
   };
 
   const name =

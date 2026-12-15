@@ -6,6 +6,10 @@ import Kamron from "./pages/kamron/Kamron";
 import FormCatalog from "./pages/formCatalog/FormCatalog";
 import AddCatalog from "./pages/addCatalog/AddCatalog";
 import PopupModal from "./components/popupModal/PopupModal";
+import EducationHub from "./pages/educationhub/EducationHub";
+import EducationCategory from "./pages/educationCategory/EducationCategory";
+import EducationArticle from "./pages/educationArticle/EducationArticle";
+import Quare from "./pages/qr/Quare";
 
 const CatalogPage = lazy(() => import("./pages/catalogPage/CatalogPage"));
 const FilterResults = lazy(() => import("./pages/filterResults/FilterResults"));
@@ -76,8 +80,13 @@ const App = () => {
             <Route path="/filterResults" element={<FilterResults />} />
             <Route path="/:categoryName/:id" element={<CatalogPage />} />
             <Route path="/news-single/:id" element={<NewsSingle />} />
+            <Route path="/education" element={<EducationHub />} />
+            <Route path="/education/:categoryId" element={<EducationCategory />} />
+            <Route path="/education/:categoryId/:articleId" element={<EducationArticle />} />
             <Route path="*" element={<NotFound />} />
           </Route>
+
+          <Route path="/quare" element={<Quare />} />
         </Routes>
 
         <PopupModal delay={10000} />

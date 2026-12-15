@@ -1,0 +1,88 @@
+$red: #e02f23;
+$red-dark: #c4261b;
+$ink: #1c1c1c;
+$box: #dadcdc;
+
+.quare {
+    max-width: 520px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: #fff;
+    color: $ink;
+    box-sizing: border-box;
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    &__poster {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    &__bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        padding: 28px 16px 36px;
+    }
+
+    &__btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 86%;
+        min-height: 84px;
+        border: 3px solid $red;
+        border-radius: 18px;
+        background: $box;
+        color: $ink;
+        font-size: 24px;
+        font-weight: 800;
+        text-align: center;
+        text-decoration: none;
+        transition: background 0.2s, color 0.2s;
+
+        &:hover,
+        &:active {
+            background: $red;
+            color: #fff;
+        }
+
+        &:focus-visible {
+            outline: 3px solid $red-dark;
+            outline-offset: 3px;
+        }
+    }
+
+    &__site {
+        color: $ink;
+        font-size: 22px;
+        text-decoration: none;
+
+        &:hover {
+            color: $red;
+        }
+    }
+
+    &__empty {
+        max-width: 420px;
+        margin: 80px auto;
+        padding: 0 16px;
+        text-align: center;
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 28px;
+        }
+
+        p {
+            margin: 0;
+            color: #667089;
+        }
+    }
+}
