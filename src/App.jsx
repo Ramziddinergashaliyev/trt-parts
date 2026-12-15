@@ -53,10 +53,12 @@ class ErrorBoundary extends React.Component {
 
 const App = () => {
   const location = useLocation();
+  const hidePopup = location.pathname.startsWith("/quare");
 
   return (
     <ErrorBoundary key={location.pathname}>
       <Suspense fallback={<Leazy />}>
+
 
         <Routes location={location}>
           <Route path="/maksud" element={<Maksud />} />
@@ -89,7 +91,7 @@ const App = () => {
           <Route path="/quare" element={<Quare />} />
         </Routes>
 
-        <PopupModal delay={10000} />
+        {!hidePopup && <PopupModal delay={10000} />}
 
       </Suspense>
     </ErrorBoundary>
