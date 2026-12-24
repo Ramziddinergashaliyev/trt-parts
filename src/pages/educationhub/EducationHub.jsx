@@ -17,65 +17,45 @@ const ArrowIcon = () => (
     </svg>
 )
 
-const EducationHub = () => {
-    const { t, i18n } = useTranslation()
-    const educationBox = i18n?.language === "ru" ? educationData : educationDataEN
+const hideBroken = (e) => (e.currentTarget.style.display = 'none')
 
-    const { hero, heroTitle, heading, intro, categories } = educationBox
+const EducationHub = () => {
+    const { i18n } = useTranslation()
+    const isRu = i18n?.language?.startsWith('ru')
+    const { hero, heroTitle, heading, intro, categories } = isRu ? educationData : educationDataEN
 
     useEffect(() => {
         window.scrollTo({ top: 0 })
     }, [])
 
     return (
-        <main className="edu-shell">
-            <section className="edu-hero">
-                <img
-                    className="edu-hero__img"
-                    src={hero}
-                    alt=""
-                    onError={(e) => (e.currentTarget.style.display = 'none')}
-                />
-
-                <div className="container edu-hero__inner">
-                    <div className="edu-hero__tab">
-                        <h1>{heroTitle}</h1>
-                    </div>
-                </div>
-            </section>
+        <main className="hub">
+            <img className="hub-cover" src={hero} alt="" onError={hideBroken} />
 
             <div className="container">
-                <section className="edu-hub__intro">
-                    <h2>{heading}</h2>
-                    <p>{intro}</p>
-                </section>
+                <header className="hub-head">
+                    <h1>{heroTitle}</h1>
+                    <div>
+                        <h2>{heading}</h2>
+                        <p>{intro}</p>
+                    </div>
+                </header>
 
-                <section className="edu-grid" style={{ '--cols': 3 }}>
-                    {categories?.map((category, index) => (
-                        <Link
-                            key={category.id}
-                            to={`/education/${category.id}`}
-                            className="edu-card"
-                            style={{ '--i': index }}
-                        >
-                            <div className="edu-card__media">
-                                <img
-                                    src={category.image}
-                                    alt=""
-                                    loading="lazy"
-                                    onError={(e) => (e.currentTarget.style.display = 'none')}
-                                />
+                <section className="hub-list">
+                    {categories?.map((category) => (
+                        <Link key={category.id} to={`/education/${category.id}`} className="hub-row">
+                            <div className="hub-row__media">
+                                <img src={category.image} alt="" loading="lazy" onError={hideBroken} />
                             </div>
-                            <div className="edu-card__body">
-                                <h3 className="edu-card__title">{category.title}</h3>
-                                <p className="edu-card__text">{category.text}</p>
-                                <span className="edu-card__link">
-                                    <span className="edu-card__link-label">Read more</span>
-                                    <span className="edu-card__arrow">
-                                        <ArrowIcon />
-                                    </span>
-                                </span>
+
+                            <div className="hub-row__text">
+                                <h3>{category.title}</h3>
+                                <p>{category.text}</p>
                             </div>
+
+                            <span className="hub-row__go" title={isRu ? 'Подробнее' : 'Read more'}>
+                                <ArrowIcon />
+                            </span>
                         </Link>
                     ))}
                 </section>

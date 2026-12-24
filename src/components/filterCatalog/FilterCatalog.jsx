@@ -208,7 +208,7 @@ function EditModal({ item, onClose, onSave, onUpdate }) {
                 <div className="modal-head">
                     <div className="modal-head-icon modal-head-icon--edit"><EditIcon /></div>
 
-                    2 <div>
+                    <div>
                         <span className="modal-title-main">Edit Part</span>
                         <span className="modal-title-sub">{item.trtNo}</span>
                     </div>

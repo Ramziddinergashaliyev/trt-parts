@@ -87,6 +87,7 @@ const NewsPage = () => {
               <FaInstagram /> Подписаться в Instagram
             </a>
           </div>
+
         </>
       )}
     </div>

@@ -8,7 +8,6 @@ import { useTranslation } from 'react-i18next';
 const NewsCard = () => {
     const { t, i18n } = useTranslation();
     const navigate = useNavigate();
-
     const productData = i18n?.languages[0] === 'rus' ? newsData : newsDataEn;
 
     const handleViewAllNews = () => navigate('/news');

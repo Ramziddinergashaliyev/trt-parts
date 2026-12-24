@@ -71,8 +71,8 @@ const Header = () => {
     { to: "/company", label: t("Компании") },
     { to: "/razdel", label: t("Каталог") },
     { to: "/accardion", label: t("Партнеры") },
+    { to: "/education", label: t("Education") },
     { to: "/contact", label: t("Контакты") },
-    // { to: "/education", label: t("Education") },
   ];
 
   const showResults = searchOpen && trimmedValue.length > 0;
@@ -81,7 +81,9 @@ const Header = () => {
   return (
     <>
       <header className={`header ${scrolled ? "header--shadow" : ""}`}>
+
         <div className="header__inner container">
+
           <NavLink to="/" className="header__logo">
             <img src={icon} alt="TRT" />
           </NavLink>
@@ -100,19 +102,7 @@ const Header = () => {
                 </NavLink>
               </li>
             ))}
-
-            <li className="header__phone-item">
-              <a className="header__phone-num" href="tel:+998712032030">
-                +99871 203‑20‑30
-              </a>
-            </li>
           </ul>
-
-          <div className="header__phone-desktop">
-            <a className="header__phone-num" href="tel:+998712032030">
-              +99871 203‑20‑30
-            </a>
-          </div>
 
           <div className="header__right">
             <button
@@ -177,7 +167,9 @@ const Header = () => {
               {menuOpen ? <MdClose /> : <RiMenuFill />}
             </button>
           </div>
+
         </div>
+
       </header>
 
       <div

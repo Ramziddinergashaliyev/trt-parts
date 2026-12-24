@@ -25,6 +25,7 @@ const Newost = () => {
             <div className="newost__card__info">
               <h3 className="newost__card__info-title">{el?.title}</h3>
               <p className="newost__card__info-text">{el?.desc}</p>
+
               <time className="newost__card__info-date" dateTime={el?.date}>
                 {el?.date}
               </time>

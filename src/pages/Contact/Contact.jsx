@@ -103,13 +103,16 @@ const Contact = () => {
               </a>
 
               <div className="contact__left__information__mail">
+
                 <img src={icon} alt="Почтовый адрес" />
+
                 <a
                   className="contact__left__information__mail-link"
                   href="mailto:sales@trt-parts.com"
                 >
                   sales@trt-parts.com
                 </a>
+
               </div>
 
               <p className="contact__left__information-adress">
