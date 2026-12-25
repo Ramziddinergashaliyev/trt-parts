@@ -14,7 +14,7 @@ $line: #e8e1e2;
 
 .hub-head {
     display: grid;
-    grid-template-columns: (4, 1fr);
+    grid-template-columns: (3, 1fr);
     gap: 24px 64px;
     align-items: start;
     margin-top: 32px;
@@ -51,7 +51,7 @@ $line: #e8e1e2;
 
 .hub-list {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     margin-top: 32px;
 }

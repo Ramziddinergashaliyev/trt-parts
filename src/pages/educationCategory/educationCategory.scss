@@ -244,21 +244,6 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
         transition: transform 1.4s $ease;
     }
 
-    // // juft bo'limlarda rasm chap tomonda
-    // @media (min-width: 861px) {
-    //     &:nth-child(even) {
-    //         .kc-row__info {
-    //             grid-column: 2;
-    //         }
-
-    //         .kc-row__media {
-    //             left: calc(50% - 50vw);
-    //             right: calc(50% + 28px);
-    //             clip-path: inset(0 100% 0 0);
-    //         }
-    //     }
-    // }
-
     &.is-visible {
         &::after {
             transform: scaleX(1);
