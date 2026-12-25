@@ -11,12 +11,6 @@ $box: #dadcdc;
     color: $ink;
     box-sizing: border-box;
 
-    *,
-    *::before,
-    *::after {
-        box-sizing: border-box;
-    }
-
     &__poster {
         display: block;
         width: 100%;

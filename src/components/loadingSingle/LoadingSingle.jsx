@@ -64,7 +64,6 @@ const LoadingSingle = () => {
         ))}
 
       </div>
-
     </div>
   );
 };

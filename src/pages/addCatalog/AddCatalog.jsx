@@ -128,7 +128,7 @@ const AddCatalog = () => {
         setYearsList([]); setYearsInput("");
         setPhotoFile(null);
         setPhotoPreview(null);
-    }; 21
+    };
 
     const getFinalList = (list, input) => {
         const trimmed = input.trim();

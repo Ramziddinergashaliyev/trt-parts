@@ -199,13 +199,16 @@ export default function Anime() {
                                 <img src={part.floatImage} alt={part.name} className="callout-img" />
 
                                 <div className="callout-label">
+
                                     <span className="callout-name">{part.name}</span>
+
                                     <button className="callout-btn">
                                         View Details
                                         <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
                                             <path d="M2 5h6M5 2l3 3-3 3" stroke="#444" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
                                         </svg>
                                     </button>
+
                                 </div>
 
                                 <div className="callout-dot">

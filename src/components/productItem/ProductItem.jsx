@@ -36,10 +36,12 @@ const ProductItem = ({ data, isTrue }) => {
     if (cardsRef.current) {
       cardsRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
     }
+
     setTimeout(() => {
       setPage(value);
       setAnimKey((k) => k + 1);
     }, 150);
+
   };
 
   const startIndex = (page - 1) * productsPerPage;

@@ -23,6 +23,7 @@ const Prinsp = () => {
         </div>
 
         <NavLink to="/company" className="prinsp__btn">
+
           <span className="prinsp__btn-text">
             {t("about_company")}
           </span>
@@ -30,6 +31,7 @@ const Prinsp = () => {
           <span className="prinsp__btn-icon">
             <FaAngleRight />
           </span>
+
         </NavLink>
       </div>
 
