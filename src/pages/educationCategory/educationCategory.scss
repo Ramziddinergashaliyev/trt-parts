@@ -43,7 +43,7 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 56px;
-    align-items: center;
+    align-items: flex-start;
     min-height: 540px;
 
     &::after {
@@ -63,7 +63,7 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     &__info {
         grid-column: 1;
         grid-row: 1;
-        padding: 72px 0;
+        padding: 42px 0px;
 
         >* {
             opacity: 0;
@@ -113,8 +113,9 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
         grid-column: 2;
         grid-row: 1;
         align-self: stretch;
-        margin: 32px 0;
+        margin: 42px 0;
         overflow: hidden;
+        border-radius: 30px;
         clip-path: inset(0 0 0 100%);
         transition: clip-path 1.1s $ease;
     }
@@ -125,6 +126,8 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
         display: block;
         width: 100%;
         height: 100%;
+        border-radius: 30px;
+        overflow: hidden;
         object-fit: cover;
         transform: scale(1.15);
         transition: transform 1.4s $ease;
