@@ -197,8 +197,7 @@ const Single = () => {
                         className={`thumbnail${selectedImage === src ? " active" : ""}`}
                         onClick={() => setSelectedImage(src)}
                         onMouseEnter={() => setHoveredImage(src)}
-                        onMouseLeave={() => setHoveredImage(null)}
-                      >
+                        onMouseLeave={() => setHoveredImage(null)}>
                         <img src={src} alt={`thumb-${i}`} />
                       </div>
                     ))
