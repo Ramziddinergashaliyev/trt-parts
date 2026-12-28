@@ -166,6 +166,7 @@ import uzbFour from "../assets/uzb/four.webp"
 import uzbFife from "../assets/uzb/fife.webp"
 
 //Education
+import eduMain from "../assets/edu/main.webp"
 import eduOne from "../assets/edu/one.webp"
 import eduTwo from "../assets/edu/two.webp"
 import eduThree from "../assets/edu/three.webp"
@@ -1376,7 +1377,7 @@ const CATALOGUE_PDF = ''
 
 export const educationDataEN = {
   heroTitle: 'TRT Knowledge Center',
-  hero: eduOne,
+  hero: eduMain,
   heading: 'Everything a car owner should know',
   intro: 'Explore how steering, suspension and braking components work, how engineers test materials and how to identify the correct replacement part. This guide is for mechanics, distributors, automotive specialists and vehicle owners.',
   categories: [
