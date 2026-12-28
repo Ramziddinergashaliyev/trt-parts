@@ -34,7 +34,7 @@ const EducationHub = () => {
 
             <div className="container">
                 <header className="hub-head">
-                    <h1>{heroTitle}</h1>
+                    {/* <h1>{heroTitle}</h1> */}
                     <div>
                         <h2>{heading}</h2>
                         <p>{intro}</p>
