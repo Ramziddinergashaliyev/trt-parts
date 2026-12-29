@@ -167,6 +167,7 @@ import uzbFife from "../assets/uzb/fife.webp"
 
 //Education
 import eduMain from "../assets/edu/main.webp"
+import eduPro1 from "../assets/edu/pro.webp"
 import eduOne from "../assets/edu/one.webp"
 import eduTwo from "../assets/edu/two.webp"
 import eduThree from "../assets/edu/three.webp"
@@ -1386,8 +1387,8 @@ export const educationDataEN = {
       number: 1,
       crumb: 'Know Your Oil',
       title: 'Suspension systems',
-      text: "FAQ's, viscosities & engine oil guide",
-      image: eduTwo,
+      text: "",
+      image: eduPro1,
       articles: [
         {
           id: '0w-motor-oil-and-viscosity-faqs',
