@@ -234,6 +234,7 @@ const AddCatalog = () => {
                 </Module>
             )}
 
+
             {isAddOpen && (
                 <Module close={() => { setIsAddOpen(false); resetForm(); }} width={550} bg={"#aaa9"}>
                     <form onSubmit={handleSubmit} className="modal">

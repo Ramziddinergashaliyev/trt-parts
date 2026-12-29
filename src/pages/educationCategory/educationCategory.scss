@@ -16,7 +16,7 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     position: relative;
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    column-gap: 20px;
+    column-gap: 50px;
     align-items: start;
     padding: 56px 0;
 
@@ -129,6 +129,17 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 }
 
+.kc-row__crumb-link {
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.2s;
+
+    &:hover {
+        opacity: 0.7;
+        text-decoration: underline;
+    }
+}
+
 .kc-table {
     margin: 6px 0 24px;
     overflow-x: auto;
@@ -144,21 +155,21 @@ $ease: cubic-bezier(0.22, 1, 0.36, 1);
     th,
     td {
         padding: 8px 10px;
-        vertical-align: top;
+        vertical-align: center;
     }
 
     th {
-        background: #2b2f38;
+        background: #D00101;
         color: #fff;
         font-weight: 700;
     }
 
     td:first-child {
-        width: 34%;
+        width: 25%;
     }
 
     tbody tr:nth-child(odd) {
-        background: #eef0f3;
+        background: #e7aaaa33;
     }
 
     tbody tr:nth-child(even) {

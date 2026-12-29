@@ -10,6 +10,7 @@ import EducationHub from "./pages/educationhub/EducationHub";
 import EducationCategory from "./pages/educationCategory/EducationCategory";
 import EducationArticle from "./pages/educationArticle/EducationArticle";
 import Quare from "./pages/qr/Quare";
+import Shock from "./pages/shock/Shock";
 
 const CatalogPage = lazy(() => import("./pages/catalogPage/CatalogPage"));
 const FilterResults = lazy(() => import("./pages/filterResults/FilterResults"));
@@ -89,6 +90,7 @@ const App = () => {
           </Route>
 
           <Route path="/quare" element={<Quare />} />
+          <Route path="/trtoriginalshockabsorbers" element={<Shock />} />
         </Routes>
 
         {!hidePopup && <PopupModal delay={10000} />}

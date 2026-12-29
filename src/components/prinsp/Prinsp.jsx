@@ -2,9 +2,9 @@ import React from "react";
 import { FaAngleRight } from "react-icons/fa6";
 import { NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import Service from "../service/Service";
 
 import "./prinsp.scss";
-import Service from "../service/Service";
 
 const Prinsp = () => {
   const { t } = useTranslation();

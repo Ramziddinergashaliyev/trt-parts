@@ -1,5 +1,5 @@
 import React, { Fragment, useEffect, useRef } from 'react'
-import { Navigate, useParams } from 'react-router-dom'
+import { Link, Navigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { getCategory, getCategoryEN } from '../../static'
 import './educationCategory.scss'
@@ -12,6 +12,7 @@ const ArticleTable = ({ table }) => (
                     {table.head.map((cell) => <th key={cell}>{cell}</th>)}
                 </tr>
             </thead>
+
             <tbody>
                 {table.rows.map((row) => (
                     <tr key={row[0]}>
@@ -25,7 +26,7 @@ const ArticleTable = ({ table }) => (
 
 const EducationCategory = () => {
     const { i18n } = useTranslation()
-    const isRu = i18n?.language === 'ru'
+    const isRu = i18n?.language === 'rus'
     const { categoryId } = useParams()
     const category = (isRu ? getCategory : getCategoryEN)(categoryId)
     const pageRef = useRef(null)
@@ -64,8 +65,14 @@ const EducationCategory = () => {
                     <section key={`${article.id}-${index}`} className="kc-row">
                         <div className="kc-row__info">
                             <div className="kc-row__crumb">
-                                <span>KNOWLEDGE CENTER</span>
-                                <span>/</span>
+                                {index === 0 && (
+                                    <>
+                                        <Link to="/education" className="kc-row__crumb-link">
+                                            KNOWLEDGE CENTER
+                                        </Link>
+                                        <span>/</span>
+                                    </>
+                                )}
                                 <span>{title}</span>
                                 <span>/</span>
                                 <span>{number}.{index + 1}</span>
